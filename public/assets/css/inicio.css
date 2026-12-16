@@ -1,0 +1,343 @@
+/* Estilos exclusivos da página inicial */
+#inicio {
+    --mata: #06482f;
+    --sol: #ffda55;
+    color: #213d32;
+    background: var(--creme, #f5f0e6);
+    overflow-wrap: anywhere;
+}
+
+#inicio a {
+    color: var(--mata);
+    font-weight: 650;
+    text-decoration: none;
+}
+
+#inicio a:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+#inicio :is(a,button,input,summary):focus-visible {
+    outline: 3px solid #2686d2;
+    outline-offset: 3px;
+}
+
+#inicio .gestao {
+    background: white;
+    font-size: .9rem;
+    border-bottom: 1px solid #e5e5e5;
+    box-shadow: 0 3px 10px #00000008;
+}
+
+#inicio .gestao .container, #inicio .linha, #inicio .links, #inicio .categorias, #inicio .rodape-card, #inicio .memoria {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+}
+
+#inicio .gestao .container {
+    padding-block: 12px;
+    gap: 12px;
+}
+
+#inicio .gestao strong {
+    margin-right: auto;
+    color: var(--verde-escuro);
+    font-size: 15px;
+}
+
+/* Foto da cidade e busca */
+#inicio .abertura {
+    background: linear-gradient(95deg,#032e24f5 0%,#053827b8 45%,#092e2129 100%), url('../img/arcoverde.jpg') center 48% / cover, var(--mata);
+    color: white;
+    padding: clamp(54px,7vw,108px) 0;
+}
+
+#inicio .chamada, #inicio small {
+    font: 700 .76rem/1.6 system-ui;
+    letter-spacing: .13em;
+    text-transform: uppercase;
+}
+
+#inicio .chamada, #inicio .memoria small {
+    color: var(--sol);
+}
+
+#inicio h1 {
+    font: 400 clamp(3rem,7.4vw,6.5rem)/1.2 Yesteryear, Georgia, serif;
+    margin: 12px 0;
+    color: white;
+    text-shadow: 0 3px 15px #0004;
+}
+
+#inicio .abertura p {
+    font-size: 1.13rem;
+    max-width: 490px;
+}
+
+#inicio form {
+    max-width: 610px;
+    background: white;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 7px 7px 7px 18px;
+    margin: 26px 0 20px;
+    color: var(--mata);
+    box-shadow: 0 6px 24px #00180f38;
+}
+
+#inicio input {
+    min-width: 0;
+    flex: 1;
+    border: 0;
+    padding: 8px 0;
+}
+
+#inicio button, #inicio .memoria a {
+    background: var(--sol);
+    color: #163527;
+    border: 0;
+    border-radius: 10px;
+    padding: 13px 24px;
+    font-weight: 700;
+}
+
+#inicio button:hover {
+    background: #ffea91;
+}
+
+#inicio .links a {
+    color: white;
+}
+
+#inicio .links i {
+    color: var(--sol);
+    margin-right: 5px;
+}
+
+/* Navegação e cartões */
+#inicio .categorias {
+    gap: 10px;
+    padding: 28px 0;
+}
+
+#inicio .categorias a {
+    border: 1px solid #d9ded5;
+    background: white;
+    border-radius: 30px;
+    padding: 10px 19px;
+    font-size: .94rem;
+}
+
+#inicio .categorias a:is(:hover,[aria-current]) {
+    background: var(--mata);
+    color: white;
+    text-decoration: none;
+}
+
+#inicio .categorias i {
+    margin-right: 5px;
+}
+
+#inicio .linha, #inicio .rodape-card, #inicio .memoria {
+    justify-content: space-between;
+}
+
+#inicio .linha {
+    margin-bottom: 20px;
+}
+
+#inicio .linha p {
+    margin: 0;
+}
+
+#inicio h2 {
+    font: 700 clamp(1.7rem,3vw,2.35rem)/1.2 Georgia,serif;
+    letter-spacing: -.035em;
+    margin: 0;
+    color: var(--mata);
+}
+
+#inicio .grade-inicio {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 22px;
+    margin-bottom: 44px;
+    align-items: start;
+}
+
+#inicio article {
+    background: white;
+    overflow: hidden;
+    border-radius: 18px;
+    box-shadow: 0 4px 16px #332d190d;
+}
+
+#inicio .foto {
+    position: relative;
+    aspect-ratio: 16/9;
+    display: grid;
+    place-items: center;
+    background: radial-gradient(circle at 85% 135%,#ffdf7929 0 45%,transparent 45.5%), linear-gradient(120deg,#104d39,#288261);
+    color: #fff5cd;
+}
+
+#inicio .foto i {
+    font-size: 3rem;
+}
+
+#inicio .foto img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    inset: 0;
+}
+
+#inicio .foto span {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: var(--sol);
+    color: #20382b;
+    font-size: .8rem;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-radius: 22px;
+}
+
+#inicio .corpo {
+    padding: 20px;
+}
+
+#inicio .corpo small {
+    color: #156445;
+}
+
+#inicio h3 {
+    font: 700 1.32rem/1.3 system-ui;
+    color: #19392c;
+    margin: 8px 0 14px;
+}
+
+#inicio article p {
+    font-size: .94rem;
+    color: #506458;
+    margin: 10px 0;
+}
+
+#inicio summary {
+    cursor: pointer;
+    color: var(--mata);
+}
+
+#inicio .rodape-card {
+    border-top: 1px solid #e8ebe5;
+    margin-top: 18px;
+    padding-top: 14px;
+    font-size: .95rem;
+}
+
+#inicio .memoria {
+    background: var(--mata);
+    padding: 32px;
+    border-radius: 18px;
+    margin: 32px 0 50px;
+}
+
+#inicio .memoria h2 {
+    color: white;
+    margin-top: 8px;
+}
+
+@media(max-width: 991px) {
+    #inicio .grade-inicio {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+    }
+
+}
+
+@media(max-width: 600px) {
+    #inicio .grade-inicio {
+        grid-template-columns: 1fr;
+    }
+
+    #inicio .gestao .container, #inicio .links {
+        gap: 10px 14px;
+        font-size: .88rem;
+    }
+
+    #inicio .categorias {
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        gap: 7px;
+    }
+
+    #inicio .categorias a {
+        font-size: .85rem;
+        padding: 10px;
+        text-align: center;
+    }
+
+    #inicio .abertura {
+        background-image: linear-gradient(#042f25ae,#042f25ed),url('../img/arcoverde.jpg');
+    }
+
+    #inicio form {
+        padding: 6px 6px 6px 12px;
+        gap: 6px;
+    }
+
+    #inicio form i {
+        display: none;
+    }
+
+    #inicio button {
+        padding: 11px 14px;
+    }
+
+    #inicio .memoria {
+        padding: 24px;
+    }
+
+}
+
+#inicio .gestao a {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: var(--verde-escuro);
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+#inicio .gestao a:hover {
+    background: var(--verde-escuro);
+    color: white;
+    transform: translateY(-2px);
+}
+
+#inicio .gestao i {
+    font-size: 16px;
+}
+
+@media (max-width: 768px) {
+    #inicio .gestao strong {
+        width: 100%;
+    }
+
+    #inicio .gestao a {
+        flex: 1 1 45%;
+        justify-content: center;
+        background: #f0f8f3;
+    }
+
+}

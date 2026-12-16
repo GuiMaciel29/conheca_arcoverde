@@ -1,0 +1,83 @@
+.acervo {
+    overflow-wrap: anywhere;
+}
+
+.ac-abas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.ac-abas a {
+    background: white;
+    border: 1px solid #115439;
+    color: #115439;
+    text-decoration: none;
+    padding: 11px 16px;
+    border-radius: 25px;
+}
+
+.ac-abas a[aria-current],.ac-abas a:hover {
+    background: #115439;
+    color: white;
+}
+
+.ac-intro {
+    background: linear-gradient(115deg,#033927,#087346);
+    color: white;
+    padding: clamp(22px,4vw,52px);
+    border-radius: 20px;
+    border-bottom: 5px solid #ffda55;
+}
+
+.ac-intro h1 {
+    font: bold clamp(2rem,5vw,3.7rem)/1.15 Georgia,serif;
+    color: white;
+}
+
+.ac-grade {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(min(100%,300px),1fr));
+    gap: 22px;
+}
+
+.ac-grade article,.ac-leitura {
+    border-radius: 16px;
+    background: white;
+    overflow: hidden;
+}
+
+.ac-grade h2 {
+    font: bold 1.45rem/1.25 Georgia,serif;
+    margin: 12px 0;
+}
+
+.ac-grade img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.ac-leitura {
+    max-width: 850px;
+    margin: auto;
+    padding: clamp(16px,4vw,46px);
+}
+
+.ac-leitura h1 {
+    margin: 20px 0;
+}
+
+.ac-leitura img {
+    width: 100%;
+    max-height: 70vh;
+    object-fit: contain;
+}
+
+.ac-texto {
+    white-space: pre-line;
+    line-height: 1.8;
+    font-size: 1.12rem;
+    margin-top: 24px;
+}

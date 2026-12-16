@@ -1,0 +1,37 @@
+.texto-formatado {
+    overflow-wrap: anywhere;
+    overflow-x: auto;
+    line-height: 1.65;
+}
+
+.texto-formatado table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-block: 1rem;
+}
+
+.texto-formatado :is(td,th) {
+    border: 1px solid #879e92;
+    padding: .45rem;
+    vertical-align: top;
+}
+
+.texto-formatado blockquote {
+    border-left: 4px solid #147449;
+    padding: .5rem 1rem;
+    background: #eff7f2;
+    margin: 1rem 0;
+}
+
+.texto-formatado a {
+    text-decoration: underline;
+}
+
+.texto-formatado :is(h1,h2,h3,h4) {
+    font-size: 1.3em;
+}
+
+.texto-formatado img {
+    max-width: 100%;
+    height: auto;
+}

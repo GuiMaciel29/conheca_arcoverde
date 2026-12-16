@@ -1,0 +1,350 @@
+.guia small, .guia h1, #total {
+    color: var(--verde-escuro);
+}
+
+.guia h1 {
+    font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.guia p {
+    color: var(--texto);
+}
+
+.guia input {
+    flex: 1;
+    min-width: 220px;
+    border-radius: 10px;
+    padding: 12px;
+}
+
+.guia select {
+    width: auto;
+    border-radius: 10px;
+}
+
+.guia input:focus, .guia select:focus {
+    border-color: var(--verde);
+    box-shadow: 0 0 0 3px rgba(1, 146, 63, 0.15);
+}
+
+.guia .btn {
+    border-radius: 10px;
+    padding: 10px 18px;
+    transition: 0.3s;
+}
+
+.grade {
+    display: grid;
+    grid-template-columns: 32% 1fr;
+    gap: 18px;
+}
+
+#mapa, .grade section {
+    height: clamp(420px, 64vh, 740px);
+    border-radius: 18px;
+    background: white;
+    overflow: auto;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+#mapa {
+    overflow: hidden;
+    z-index: 0;
+    background: #e2eadc;
+    width: 100%;
+}
+
+#total {
+    display: block;
+    padding: 16px;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    border-bottom: 2px solid var(--verde);
+}
+
+#lista article {
+    padding: 16px;
+    border-bottom: 1px solid #eeeeee;
+    transition: 0.3s;
+}
+
+#lista article:hover {
+    background: #f0f8f1;
+}
+
+#lista button {
+    display: block;
+    background: none;
+    border: none;
+    padding: 4px 0;
+    font-weight: bold;
+    text-align: left;
+    color: #163e2a;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+#lista button:hover {
+    text-decoration: underline;
+}
+
+#lista span {
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+#lista article div {
+    font-size: 0.9rem;
+    color: #666666;
+    margin-bottom: 5px;
+}
+
+#lista a {
+    color: var(--verde-escuro);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-top: 8px;
+}
+
+#lista a:hover {
+    text-decoration: underline;
+}
+
+.guia small a {
+    color: var(--verde-escuro);
+}
+
+.guia .pin {
+    width: 36px;
+    height: 36px;
+    display: grid;
+    place-items: center;
+    border: 2px solid white;
+    border-radius: 50%;
+    color: white;
+    font-size: 17px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+    transition: 0.2s;
+}
+
+.guia .pin:hover {
+    transform: scale(1.15);
+}
+
+.leaflet-popup-content-wrapper {
+    border-radius: 15px;
+}
+
+.leaflet-popup-content {
+    font-size: 14px;
+    min-width: 150px;
+}
+
+.ficha-mapa > strong {
+    display: block;
+    color: var(--verde-escuro);
+    margin-bottom: 8px;
+}
+
+.ficha-mapa > a {
+    color: var(--verde-escuro);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+@media (max-width: 800px) {
+    .grade {
+        grid-template-columns: 100%;
+    }
+
+    #mapa {
+        grid-row: 1;
+        height: 48vh;
+        min-height: 350px;
+    }
+
+    .grade section {
+        height: 350px;
+    }
+
+    .guia select {
+        width: 100%;
+    }
+
+    .guia input {
+        width: 100%;
+    }
+
+    .guia .btn {
+        flex: 1;
+    }
+
+}
+
+
+.ficha-mapa img {
+    width: 100%;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.ficha-mapa > a, #lista a {
+    display: block;
+}
+/* ==========================================
+   LEGENDA DO MAPA
+========================================== */
+
+.legenda-mapa {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px #00000015;
+}
+
+/* Botão da legenda */
+
+.legenda-mapa > button {
+    background: var(--verde);
+    border: none;
+    border-radius: 15px;
+    padding: 15px 20px;
+    font-size: 17px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.legenda-mapa > button:hover {
+    background: #006b30;
+}
+
+.legenda-mapa > button:focus {
+    box-shadow: none;
+}
+
+.legenda-mapa > button:focus-visible {
+    outline: 3px solid var(--dourado, #c18b45);
+    outline-offset: -4px;
+}
+
+/* Botão quando estiver aberto */
+
+.legenda-mapa > button[aria-expanded="true"] {
+    border-radius: 15px 15px 0 0;
+}
+
+/* Animação da seta */
+
+.seta-legenda {
+    transition: transform 0.3s ease;
+}
+
+.legenda-mapa button[aria-expanded="true"] .seta-legenda {
+    transform: rotate(180deg);
+}
+
+/* Contador de categorias */
+
+.legenda-mapa .badge {
+    border-radius: 50px;
+    padding: 6px 10px;
+    font-size: 13px;
+}
+
+/* Itens da legenda */
+
+.item-legenda {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.item-legenda:hover {
+    background: #f1f5f2;
+    transform: translateX(4px);
+}
+
+/* Ícones das categorias */
+
+.icone-legenda {
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 18px;
+    box-shadow: 0 3px 6px #00000020;
+}
+
+/* Títulos */
+
+.legenda-mapa h5 {
+    color: var(--verde);
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Informações adicionais */
+
+.legenda-mapa p {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 12px;
+    font-size: 15px;
+    color: var(--texto);
+}
+
+.legenda-mapa p i {
+    font-size: 18px;
+    color: var(--verde);
+    min-width: 22px;
+}
+
+/* Linha divisória */
+
+.legenda-mapa hr {
+    margin: 25px 0;
+    opacity: 0.15;
+}
+
+/* Responsividade */
+
+@media (max-width: 768px) {
+
+    .legenda-mapa > button {
+        font-size: 15px;
+        padding: 12px 15px;
+    }
+
+    .item-legenda {
+        font-size: 14px;
+        padding: 6px;
+    }
+
+    .icone-legenda {
+        width: 34px;
+        height: 34px;
+        min-width: 34px;
+        font-size: 16px;
+    }
+
+    .legenda-mapa p {
+        font-size: 14px;
+    }
+
+}

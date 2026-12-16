@@ -1,0 +1,262 @@
+#painel {
+    --verde: #09563e;
+    --linha: #e2e8e3;
+    color: #19392f;
+    padding: 34px 16px 50px;
+    max-width: 1180px;
+    margin: auto;
+    font: 15px/1.5 system-ui,sans-serif;
+}
+
+#painel :is(a,button) {
+    font: inherit;
+    font-weight: 600;
+    text-decoration: none;
+    color: var(--verde);
+    cursor: pointer;
+}
+
+#painel button {
+    background: none;
+    border: 0;
+    padding: 6px;
+}
+
+#painel a:hover,#painel button:hover {
+    text-decoration: underline;
+}
+
+#painel :is(.topo,.atalhos,.abas,.filtros,.acoes,.navega) {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+#painel .topo {
+    background: linear-gradient(110deg,#093e31,#0c6647);
+    padding: 28px 32px;
+    border-radius: 18px;
+    color: white;
+    justify-content: space-between;
+    box-shadow: inset 0 -4px #efc64c;
+}
+
+#painel .topo small {
+    color: #ffe080;
+    letter-spacing: .13em;
+    font-weight: 700;
+    font-size: 11px;
+}
+
+#painel h1 {
+    font: 700 clamp(28px,4vw,40px)/1.2 system-ui;
+    color: white;
+    margin: 6px 0;
+    letter-spacing: -.03em;
+}
+
+#painel p,#painel form {
+    margin: 0;
+}
+
+#painel .atalhos a {
+    padding: 10px 15px;
+    background: white;
+    border-radius: 9px;
+}
+
+#painel .atalhos a+a {
+    background: #ffda69;
+    color: #233b2c;
+}
+
+#painel #resumo {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 14px;
+    margin: 20px 0;
+}
+
+#painel #resumo button,#painel .quadro {
+    background: white;
+    border: 1px solid var(--linha);
+    border-radius: 14px;
+    box-shadow: 0 3px 12px #17372508;
+}
+
+#painel #resumo button {
+    padding: 16px 20px;
+    text-align: left;
+    position: relative;
+    color: #486258;
+}
+
+#painel #resumo button[aria-pressed=true] {
+    border-color: #167352;
+    box-shadow: inset 0 0 0 1px #167352;
+}
+
+#painel #resumo b {
+    display: block;
+    font-size: 30px;
+    line-height: 1.25;
+    color: #143c30;
+}
+
+#painel #resumo i {
+    position: absolute;
+    right: 14px;
+    top: 22%;
+    font-size: 22px;
+    background: #e7f5ed;
+    border-radius: 12px;
+    padding: 8px 13px;
+    color: #126544;
+}
+
+#painel .abas {
+    padding: 10px 20px 0;
+    border-bottom: 1px solid var(--linha);
+}
+
+#painel .abas button {
+    padding: 12px 6px;
+    border-bottom: 3px solid transparent;
+    color: #60706b;
+}
+
+#painel .abas button[aria-pressed=true] {
+    border-color: #087646;
+    color: #075c35;
+}
+
+#painel .abas a {
+    margin-left: auto;
+}
+
+#painel .filtros,#painel .navega,#painel .vazio {
+    padding: 16px 22px;
+}
+
+#painel :is(input,select,.navega button) {
+    border: 1px solid #cad6cf;
+    background: white;
+    padding: 9px 12px;
+    border-radius: 8px;
+    font: inherit;
+    color: #26473b;
+    min-width: 0;
+}
+
+#painel input {
+    flex: 1;
+}
+
+#painel article {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr auto;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 22px;
+    border-block: 1px solid var(--linha);
+    margin-bottom: -1px;
+    overflow-wrap: anywhere;
+}
+
+#painel article:hover {
+    background: #fafcf9;
+}
+
+#painel article small {
+    display: block;
+    color: #62746b;
+    margin-top: 3px;
+}
+
+#painel :is(.sim,.nao) {
+    justify-self: start;
+    background: #e2f5e9;
+    color: #096137;
+    font-weight: 600;
+    font-size: 13px;
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+
+#painel .nao {
+    background: #f0f1ef;
+    color: #515953;
+}
+
+#painel .acoes {
+    font-size: 14px;
+}
+
+#painel .acoes button {
+    color: #ae332b;
+}
+
+#painel .navega span {
+    margin-right: auto;
+}
+
+#painel button:disabled {
+    opacity: .5;
+    cursor: default;
+}
+
+#painel .gerenciar {
+    display: inline-block;
+    margin-top: 16px;
+}
+
+@media(max-width:800px) {
+    #painel #resumo {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+
+    #painel #resumo i {
+        display: none;
+    }
+
+    #painel article {
+        grid-template-columns: 1fr auto;
+    }
+
+    #painel article div {
+        grid-column: 1/-1;
+    }
+
+    #painel .filtros input {
+        flex-basis: 100%;
+    }
+
+    #painel select {
+        flex: auto;
+    }
+
+    #painel .topo {
+        padding: 20px;
+    }
+
+    #painel :is(.navega,.filtros,article,.abas) {
+        padding-inline: 12px;
+        gap: 8px;
+    }
+
+    #painel .navega {
+        font-size: 13px;
+    }
+
+    #painel .atalhos a {
+        padding: 9px;
+        font-size: 14px;
+    }
+
+}
+
+#painel article[hidden] {
+    display: none;
+}

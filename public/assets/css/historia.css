@@ -1,0 +1,372 @@
+/* ==========================================
+   PÁGINA DE HISTÓRIA
+========================================== */
+
+.pagina-historia {
+    background: var(--creme, #f5f0e6);
+    color: var(--texto, #292521);
+}
+
+/* Banner */
+
+.historia-banner {
+    background:
+        linear-gradient(90deg, #033d2beb, #033d2b70),
+        url("../img/historia/banner.jpg") center / cover;
+
+    background-color: #06482f;
+    padding: 110px 0;
+    color: white;
+    border-bottom: 5px solid #d4a843;
+}
+
+.historia-banner h1 {
+    color: white;
+    font-family: Georgia, serif;
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.historia-banner p {
+    font-size: 19px;
+    line-height: 1.8;
+    max-width: 650px;
+    color: white;
+}
+
+.historia-etiqueta {
+    color: #ffdc62;
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* ==========================================
+   ÍNDICE LATERAL
+========================================== */
+
+.historia-indice {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    border-top: 4px solid #d4a843;
+    box-shadow: 0 5px 20px #0000000d;
+    height: auto;
+}
+
+.historia-indice h2 {
+    font-size: 19px;
+    color: #06482f;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.historia-indice a {
+    display: block;
+    text-decoration: none;
+    color: #454545;
+    font-size: 14px;
+    padding: 12px 8px;
+    border-bottom: 1px solid #eeeeee;
+    transition: 0.3s;
+}
+
+.historia-indice a:hover {
+    color: #006747;
+    background: #edf5ef;
+    padding-left: 15px;
+    border-radius: 5px;
+}
+
+.historia-indice a:last-child {
+    border-bottom: none;
+}
+
+/* ==========================================
+   CONTEÚDO
+========================================== */
+
+.historia-conteudo {
+    min-width: 0;
+}
+
+.historia-capitulo {
+    display: flow-root;
+    margin-bottom: 50px;
+    padding-bottom: 35px;
+    border-bottom: 1px solid #d9d3c5;
+    scroll-margin-top: 110px;
+}
+
+.historia-periodo {
+    display: inline-block;
+    color: #805519;
+    font-weight: bold;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.historia-capitulo h2 {
+    color: #06482f;
+    font-family: Georgia, serif;
+    font-size: clamp(1.8rem, 4vw, 2.4rem);
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.historia-capitulo h2::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 4px;
+    margin-top: 12px;
+    border-radius: 5px;
+    background: #d4a843;
+}
+
+.historia-capitulo h3 {
+    color: #006747;
+    font-size: 24px;
+    font-weight: 600;
+    margin-top: 30px;
+    margin-bottom: 18px;
+    clear: both;
+}
+
+.historia-capitulo p {
+    font-size: 18px;
+    line-height: 1.9;
+    margin-bottom: 22px;
+    color: #39352f;
+}
+
+.historia-capitulo li {
+    margin-bottom: 12px;
+}
+
+.historia-capitulo a {
+    color: #006747;
+}
+
+/* ==========================================
+   IMAGENS HISTÓRICAS
+========================================== */
+
+.historia-imagem {
+    background: white;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px #00000015;
+    border: 1px solid #e2ddd3;
+}
+
+.historia-imagem a {
+    display: block;
+    overflow: hidden;
+    border-radius: 7px;
+}
+
+.historia-imagem img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 7px;
+    cursor: zoom-in;
+    transition: transform 0.4s;
+}
+
+.historia-imagem img:hover {
+    transform: scale(1.04);
+}
+
+/* Imagem à esquerda */
+
+.historia-imagem.esquerda {
+    float: left;
+    width: 42%;
+    margin: 8px 28px 20px 0;
+}
+
+/* Imagem à direita */
+
+.historia-imagem.direita {
+    float: right;
+    width: 42%;
+    margin: 8px 0 20px 28px;
+}
+
+/* Imagem centralizada */
+
+.historia-imagem.centro {
+    clear: both;
+    width: 75%;
+    margin: 30px auto;
+}
+
+/* Imagem ocupando toda a largura */
+
+.historia-imagem.completa {
+    clear: both;
+    width: 100%;
+    margin: 30px 0;
+}
+
+/* Legenda das imagens */
+
+.historia-imagem figcaption {
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #514c44;
+    font-style: italic;
+    padding: 12px 8px 4px;
+}
+
+/* Créditos das imagens */
+
+.historia-imagem figcaption small {
+    display: block;
+    color: #746d63;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* ==========================================
+   CURIOSIDADES
+========================================== */
+
+.historia-destaque {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    clear: both;
+    background: #fff7dc;
+    border-left: 5px solid #d4a843;
+    border-radius: 12px;
+    padding: 25px;
+    margin: 35px 0;
+}
+
+.historia-destaque > i {
+    color: #996915;
+    font-size: 30px;
+}
+
+.historia-destaque h3 {
+    color: #77500e;
+    font-size: 20px;
+    margin: 0 0 10px;
+}
+
+.historia-destaque p {
+    margin: 0;
+    font-size: 16px;
+}
+
+/* ==========================================
+   LINHA DO TEMPO
+========================================== */
+
+.historia-timeline {
+    position: relative;
+    border-left: 3px solid #006747;
+    padding-left: 30px;
+    margin: 40px 0 20px 10px;
+}
+
+.historia-evento {
+    position: relative;
+    background: white;
+    padding: 20px 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px #0000000d;
+    transition: 0.3s;
+}
+
+.historia-evento:hover {
+    transform: translateX(5px);
+}
+
+.historia-evento::before {
+    content: "";
+    position: absolute;
+    left: -40px;
+    top: 25px;
+    width: 17px;
+    height: 17px;
+    background: #d4a843;
+    border: 3px solid #006747;
+    border-radius: 50%;
+}
+
+.historia-evento strong {
+    color: #006747;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.historia-evento p {
+    margin: 8px 0 0;
+    font-size: 16px;
+}
+
+/* ==========================================
+   RESPONSIVIDADE
+========================================== */
+
+@media (max-width: 991px) {
+
+    .historia-indice {
+        position: static;
+        max-height: none;
+    }
+
+    .historia-banner {
+        padding: 70px 0;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .historia-imagem.esquerda,
+    .historia-imagem.direita,
+    .historia-imagem.centro,
+    .historia-imagem.completa {
+        float: none;
+        width: 100%;
+        margin: 25px auto;
+    }
+
+    .historia-capitulo p {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+    .historia-banner p {
+        font-size: 16px;
+    }
+
+    .historia-destaque {
+        padding: 18px;
+        gap: 12px;
+    }
+
+    .historia-evento {
+        padding: 15px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .historia-imagem img,
+    .historia-evento,
+    .historia-indice a {
+        transition: none;
+    }
+
+}

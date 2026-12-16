@@ -1,0 +1,162 @@
+.conta {
+    --mata: #06482f;
+    --claro: #e7f3eb;
+    overflow-wrap: anywhere;
+}
+.capa-conta {
+    height: clamp(140px, 20vw, 250px);
+    background: linear-gradient(125deg, #063e29, #01923f);
+    border-radius: 20px 20px 0 0;
+    overflow: hidden;
+    border-bottom: 5px solid #ffcd38;
+    box-shadow: 0 3px #c73436;
+}
+.capa-conta img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.identidade, .linha-conta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    align-items: center;
+    padding: 18px;
+}
+.identidade {
+    background: white;
+    margin: 3px 0 24px;
+    border-radius: 0 0 20px 20px;
+}
+.identidade div, .linha-conta > :first-child {
+    flex: 1;
+    min-width: 145px;
+}
+.identidade h1 {
+    font-size: 1.7rem;
+    margin: 0;
+}
+.conta .avatar {
+    display: grid;
+    place-items: center;
+    width: 120px;
+    height: 120px;
+    margin-top: -64px;
+    border: 5px solid white;
+    border-radius: 50%;
+    object-fit: cover;
+    background: var(--claro);
+    color: var(--mata);
+    font-size: 64px;
+}
+.grade-conta {
+    display: grid;
+    grid-template-columns: 225px minmax(0, 1fr);
+    gap: 20px;
+    align-items: start;
+}
+.grade-conta nav, .grade-conta section, .conta article {
+    background: white;
+    padding: 20px;
+    border: 1px solid #dce6de;
+    border-radius: 16px;
+}
+.grade-conta nav a {
+    display: block;
+    padding: 10px;
+    color: var(--mata);
+    text-decoration: none;
+    border-radius: 8px;
+}
+.grade-conta nav a:hover, .grade-conta [aria-current] {
+    background: var(--claro);
+    font-weight: bold;
+}
+.conta h2, .conta h3 {
+    color: var(--mata);
+    font-weight: bold;
+    margin: 10px 0 18px;
+}
+.conta h3 {
+    font-size: 1.25rem;
+}
+.numeros {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 12px;
+    margin: 24px 0;
+}
+.numeros div {
+    background: var(--claro);
+    color: var(--mata);
+    padding: 16px;
+    border-radius: 14px;
+}
+.numeros strong {
+    display: block;
+    font-size: 1.8rem;
+}
+.conta article, .conta form, .conta label {
+    display: block;
+    margin: 12px 0;
+}
+.conta input:not([type=checkbox],[type=radio],[type=hidden]),
+.conta textarea, .conta select {
+    display: block;
+    width: 100%;
+    border: 1px solid #9aaca0;
+    background: white;
+    color: #20352a;
+    border-radius: 8px;
+    padding: 10px;
+    margin: 6px 0 12px;
+}
+.linha-conta {
+    border-bottom: 1px solid #dce6de;
+    padding: 6px 0;
+}
+.conta article img {
+    max-width: 100%;
+    max-height: 420px;
+}
+.conta .estrelas {
+    display: inline-flex;
+    flex-direction: row-reverse;
+}
+.estrelas input {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+}
+.estrelas label {
+    cursor: pointer;
+    font-size: 36px;
+    color: #909990;
+}
+.estrelas input:checked ~ label {
+    color: #d89400;
+}
+.estrelas:hover label {
+    color: #909990;
+}
+.estrelas label:hover, .estrelas label:hover ~ label {
+    color: #d89400;
+}
+.estrelas input:focus-visible + label {
+    outline: 2px solid green;
+}
+@media (max-width: 760px) {
+    .grade-conta {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .grade-conta nav {
+        display: flex;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+    .conta .avatar {
+        width: 88px;
+        height: 88px;
+        font-size: 46px;
+    }
+}
